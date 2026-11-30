@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiaa's Personal Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --black: #090708;
+    --dark: #160d11;
+    --card: #211218;
+    --maroon: #650f2b;
+    --red: #941e43;
+    --pink: #c18a98;
+    --white: #f5e9ec;
+    --gray: #a99aa0;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 20px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(9,7,8,.96);
+    border-bottom: 1px solid #391621;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--pink);
+}
+
+nav a {
+    text-decoration: none;
+    color: #d8c7cc;
+    margin-left: 22px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--pink);
+}
+
+/* HOME */
+
+.hero {
+    min-height: 90vh;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 40px;
+    background:
+        radial-gradient(circle at 80% 40%, #4b1427 0%, transparent 38%),
+        var(--black);
+}
+
+.hero-text {
+    max-width: 530px;
+}
+
+.hero-text small {
+    color: var(--pink);
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.hero-text h1 span {
+    color: #b74b6b;
+    font-style: italic;
+}
+
+.hero-text p {
+    color: #c4b2b8;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 13px 30px;
+    background: var(--maroon);
+    border: 1px solid #9c3453;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--red);
+    transform: translateY(-4px);
+}
+
+.hero-img img {
+    width: 290px;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 150px 150px 15px 15px;
+    border: 5px solid #52182b;
+    box-shadow: 0 0 35px #650f2b55;
+}
+
+/* GENERAL SECTION */
+
+section {
+    padding: 85px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: var(--pink);
+}
+
+.section-title p {
+    font-size: 12px;
+    color: var(--gray);
+    margin-top: 10px;
+}
+
+/* ABOUT */
+
+.about {
+    background: #130c0f;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.about-text h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #d89aaa;
+}
+
+.about-text p {
+    font-size: 13px;
+    line-height: 2.2;
+    color: #c1afb5;
+    margin-bottom: 15px;
+}
+
+.bio-card {
+    background: linear-gradient(140deg,#29131d,#180d12);
+    padding: 30px;
+    border: 1px solid #542237;
+    border-radius: 16px;
+}
+
+.bio-card h3 {
+    color: var(--pink);
+    margin-bottom: 18px;
+}
+
+.bio-card p {
+    color: #d0bec4;
+    font-size: 13px;
+    padding: 11px 0;
+    border-bottom: 1px solid #48202e;
+}
+
+.bio-card b {
+    color: #e4a5b7;
+}
+
+/* HOBBY */
+
+.hobby-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.hobby-card {
+    text-align: center;
+    background: var(--card);
+    padding: 30px 18px;
+    border: 1px solid #492031;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.hobby-card:hover {
+    transform: translateY(-7px);
+    background: #361522;
+}
+
+.hobby-card span {
+    font-size: 35px;
+}
+
+.hobby-card h3 {
+    margin: 15px 0 10px;
+    color: #d895a8;
+}
+
+.hobby-card p {
+    font-size: 12px;
+    color: #bbaab0;
+    line-height: 1.8;
+}
+
+/* FAVORITE GROUP */
+
+.groups {
+    background: #130c0f;
+}
+
+.group-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.group-card {
+    background: #24131a;
+    border: 1px solid #5c263a;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    transition: .3s;
+}
+
+.group-card:hover {
+    transform: translateY(-6px);
+}
+
+.group-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.group-card h3 {
+    margin-top: 15px;
+    color: #dfa0b1;
+}
+
+.group-card p {
+    color: #b9a5ad;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* IDOL */
+
+.idol {
+    text-align: center;
+}
+
+.idol-card {
+    max-width: 280px;
+    margin: auto;
+    background: #211218;
+    padding: 18px;
+    border-radius: 17px;
+    border: 1px solid #65243b;
+}
+
+.idol-card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.idol-card h3 {
+    margin: 15px 0 5px;
+    color: #e0a1b2;
+}
+
+.idol-card p {
+    color: #bba8ae;
+    font-size: 12px;
+}
+
+/* LITTLE THINGS */
+
+.little {
+    background: #130c0f;
+}
+
+.little-container {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 18px;
+}
+
+.little-card {
+    padding: 25px;
+    background: #24141a;
+    border-left: 3px solid #841b3b;
+    border-radius: 8px;
+}
+
+.little-card h3 {
+    color: #d99aaa;
+    margin-bottom: 10px;
+}
+
+.little-card p {
+    color: #bcaab0;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* QUOTE */
+
+.quote {
+    text-align: center;
+    background: linear-gradient(130deg,#370f20,#11090d);
+}
+
+.quote h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 29px;
+    font-style: italic;
+    color: #e3a3b4;
+}
+
+.quote p {
+    color: #c2aeb5;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 35px;
+    background: #090708;
+    border-top: 1px solid #48202e;
+}
+
+footer h3 {
+    color: #d99aaa;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #95838a;
+    line-height: 2;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 11px;
+    }
+
+    .hero {
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 45px;
+    }
+
+    .hero-img img {
+        width: 230px;
+        height: 300px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hobby-container,
+    .group-container {
+        grid-template-columns: 1fr;
+    }
+
+    .little-container {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Biodata</a>
+        <a href="#hobby">Hobby</a>
+        <a href="#groups">Groups</a>
+        <a href="#favorite">Favorite</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <small>WELCOME TO MY PERSONAL WEBSITE</small>
+
+        <h1>Hii, I'm <span>Fiaa!</span></h1>
+
+        <p>
+            Halloo everyone!! Welcome to my personal website.
+        </p>
+
+        <a href="#about" class="btn">여기 ↗</a>
+    </div>
+
+    <div class="hero-img">
+        <img src="foto-fia.jpg" alt="Foto Fiaa">
+    </div>
+
+</section>
+
+<!-- BIODATA -->
+<section class="about" id="about">
+
+    <div class="section-title">
+        <h2>About Me.</h2>
+        <p> Sedikit perkenalan tentang aku ♡</p>
+    </div>
+
+    <div class="about-content">
+
+        <div class="about-text">
+
+            <h3>Let me introduce myself!</h3>
+
+            <p>
+                Haiii!! Kenalin, aku Fiaa.
+                Aku adalah seseorang yang suka menikmati
+                hal-hal kecil dalam kehidupan.
+                Kadang aku suka melakukan banyak hal,
+                kadang juga cuma ingin santai dan menikmati waktu.
+            </p>
+
+            <p>
+                Aku punya beberapa hobi dan kesukaan yang
+                selalu bikin aku happy. Aku juga suka
+                menghabiskan waktu dengan mendengarkan musik,
+                menonton, dan melakukan hal-hal yang aku suka.
+            </p>
+
+            <p>
+                That's a little story about me!
+                Nice to meet you, everyone ♡
+            </p>
+
+        </div>
+
+        <div class="bio-card">
+
+            <h3>Personal Information ♡</h3>
+
+            <p><b>Nama :</b> Alifia Fajria</p>
+            <p><b>Nama Panggilan :</b> Fiaa </p>
+            <p><b>Sekolah :</b> SMKN 1 GARUT</p>
+            <p><b>Kelas :</b> X PPLG 2</p>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- HOBBY -->
+<section id="hobby">
+
+    <div class="section-title">
+        <h2>My Hobbies.</h2>
+        <p>Hal yang aku sukai ♡</p>
+    </div>
+
+    <div class="hobby-container">
+
+        <div class="hobby-card">
+            <span>🎧</span>
+            <h3>Listening Music</h3>
+            <p>Aku suka mendengarkan musik kapan pun dan di mana pun.</p>
+        </div>
+
+        <div class="hobby-card">
+            <span>🎬</span>
+            <h3>Watching</h3>
+            <p>Menonton film, drama, dan berbagai video menarik.</p>
+        </div>
+
+        <div class="hobby-card">
+            <span>📸</span>
+            <h3>Photography</h3>
+            <p>Suka mengabadikan momen-momen yang berkesan.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAVORITE GROUP -->
+<section class="groups" id="groups">
+
+    <div class="section-title">
+        <h2>My Favorite Groups.</h2>
+        <p>Sayang-sayangnya aku ♡</p>
+    </div>
+
+    <div class="group-container">
+
+        <div class="group-card">
+            <img src="group1.jpg" alt="Favorite Group 1">
+            <h3>NCT DREAM</h3>
+            <p>6 Dream ♡</p>
+        </div>
+
+        <div class="group-card">
+            <img src="group2.jpg" alt="Favorite Group 2">
+            <h3>aespa</h3>
+            <p>4 girl!</p>
+        </div>
+
+        <div class="group-card">
+            <img src="group3.jpg" alt="Favorite Group 3">
+            <h3>Heart2Heart</h3>
+            <p>8 heart!</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAVORITE IDOL -->
+<section class="idol" id="favorite">
+
+    <div class="section-title">
+        <h2>My Favorite Idol.</h2>
+        <p>Someone who makes me happy ♡</p>
+    </div>
+
+    <div class="idol-card">
+
+        <img src="na.jpg" alt="Favorite idol">
+
+        <h3>Na Jaemin (나 재민) </h3>
+
+        <p>Kehangatan dalam senyuman manisnya.</p>
+
+    </div>
+
+</section>
+
+<!-- OTHER FAVORITES -->
+<section class="little">
+
+    <div class="section-title">
+        <h2>Little Things About Me.</h2>
+        <p>Random!</p>
+    </div>
+
+    <div class="little-container">
+
+        <div class="little-card">
+            <h3>♡ Favorite Color</h3>
+            <p>Black, Maroon, Pink dan lainnya.</p>
+        </div>
+
+        <div class="little-card">
+            <h3>♡ Favorite Food</h3>
+            <p> Mie, Cookies, Cake</p>
+        </div>
+
+        <div class="little-card">
+            <h3>♡ Favorite Drink</h3>
+            <p>Matcha, Jus Alpukat, Susu Strawberry.</p>
+        </div>
+
+        <div class="little-card">
+            <h3>♡ Favorite Song</h3>
+            <p>Best Part - H.E.R.</p>
+            <p>Rainbow - NCT DREAM</p>
+        </div>
+        
+    </div>
+
+</section>
+
+<!-- QUOTE -->
+<section class="quote">
+
+    <h2>"Just a girl with her own little world."</h2>
+
+    <p>— Fiaa ♡</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>kkyuping eomma. ♡</h3>
+
+    <p>Thank you for visiting my little world.</p>
+
+   
+
+</footer>
+
+</body>
+</html>
